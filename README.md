@@ -1,26 +1,31 @@
-![AmbientLED by kaoskinkae](Header.svg)
+![AmbientLED](Header.svg)
 
-# AmbientLED · RGB desde macOS Tahoe
+**English** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
 
-Tras años arrancando Windows para cambiar el color de la tira, por fin pude hacerlo desde macOS. La primera prueba duró tres segundos. La tira se puso roja y volvió al multicolor. Ahora puedo elegir el color en una ventana de SwiftUI.
+# AmbientLED 0.4.1
 
-**Versión experimental para Gigabyte Z390 UD · Intel · IT8688E · LED_C RGB de 12 V.** Probada en un equipo con Tahoe 26.7.5 y OpenCore. Proyecto independiente de kaoskinkae.
+Control a 12 V RGB strip connected to LED_C directly from macOS Tahoe. Select a fixed colour or restore the hardware colour cycle.
 
-[Descargar aplicación 0.4.1](AmbientLED-0.4.1-App.zip?raw=1) · [Descargar kext 0.4.0](AmbientLED-0.4.0-Kext.zip?raw=1) · [SHA-256](SHA256SUMS)
+## Downloads
 
-## Prueba en USB
+[![App](https://img.shields.io/badge/App-0.4.1-006a75?style=for-the-badge)](AmbientLED-0.4.1-App.zip?raw=1) [![Driver](https://img.shields.io/badge/Driver-0.4.0-006a75?style=for-the-badge)](AmbientLED-0.4.0-Kext.zip?raw=1) [![Source](https://img.shields.io/badge/Source-ZIP-006a75?style=for-the-badge)](Codigo.zip?raw=1)
 
-El kext experimental accede al firmware y al Super I/O. Puede bloquear el arranque o interferir con otros controladores. Usa una copia de OpenCore en un USB y conserva un arranque alternativo. No se ha verificado en otras placas. Los binarios no están notarizados.
+[SHA-256](SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
 
-1. Descomprime AmbientLED.kext en EFI/OC/Kexts del USB. Añádelo a Kernel → Add y activa la entrada.
-2. Añade `z390ledprobe=1` a los boot-args existentes de la copia. Arranca Tahoe desde ese OpenCore.
-3. Abre AmbientLED.app, elige un color y pulsa «Aplicar a la tira». macOS solicita autorización en cada cambio.
-4. Selecciona Multicolor para recuperar el efecto automático. Para retirar el controlador, arranca con la EFI original.
+## Installation
 
-Se han confirmado físicamente rojo, verde y multicolor. El apagado usa RGB cero y queda pendiente de verificación visual. La app 0.4.1 incorpora el pez luminoso y mantiene el control de la 0.4.0.
+> Experimental. Tested on one Intel Gigabyte Z390 UD with IT8688E. Firmware access can cause boot failures. Keep a working EFI on another drive.
 
-## Build
+1. Copy the kext into EFI/OC/Kexts on a test USB and enable it under Kernel → Add.
+2. Append `z390ledprobe=1` to the existing boot-args for kext 0.4.0. Verbose mode is optional.
+3. Boot from USB, open the app and click “Aplicar a la tira”. Each change requires administrator approval.
 
-Extract [Codigo.zip](Codigo.zip?raw=1). On Intel macOS with the Tahoe SDK, run `sh build.sh`. The app uses SwiftUI and a privileged one-shot helper. The driver accepts fixed RGB or hardware cycling only after matching the board profile. No EFI or Windows binaries are included.
+To roll back, boot the original EFI. The interface is in Spanish.
 
-Firmware query reference: [it87](https://github.com/frankcrawford/it87/blob/master/it87.c).
+```sh
+ioreg -r -c Z390AmbientLED -l
+```
+
+`ProbeState = IDs` · `RGBWritable = Yes` · `AmbientLEDProtocol = 2`
+
+[VirtualSMC](https://github.com/acidanthera/VirtualSMC) · [it87](https://github.com/frankcrawford/it87/blob/master/it87.c)
