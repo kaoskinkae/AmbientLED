@@ -8,9 +8,9 @@
 
 ## Загрузки
 
-[![Приложение](https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-0.4.1-006a75?style=for-the-badge)](AmbientLED-0.4.1-App.zip?raw=1) [![Драйвер](https://img.shields.io/badge/%D0%94%D1%80%D0%B0%D0%B9%D0%B2%D0%B5%D1%80-0.4.0-006a75?style=for-the-badge)](AmbientLED-0.4.0-Kext.zip?raw=1) [![Исходники](https://img.shields.io/badge/%D0%98%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8-ZIP-006a75?style=for-the-badge)](Codigo.zip?raw=1)
+[![Приложение](https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-0.4.1-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.4.1/AmbientLED-0.4.1-App.zip) [![Драйвер](https://img.shields.io/badge/%D0%94%D1%80%D0%B0%D0%B9%D0%B2%D0%B5%D1%80-0.4.0-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.4.1/AmbientLED-0.4.0-Kext.zip) [![Исходники](https://img.shields.io/badge/%D0%98%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.4.1/Codigo.zip)
 
-[SHA-256](SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
+[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.4.1/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
 
 ## Установка
 

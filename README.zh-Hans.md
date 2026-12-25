@@ -8,9 +8,9 @@
 
 ## 下载
 
-[![应用](https://img.shields.io/badge/%E5%BA%94%E7%94%A8-0.4.1-006a75?style=for-the-badge)](AmbientLED-0.4.1-App.zip?raw=1) [![驱动](https://img.shields.io/badge/%E9%A9%B1%E5%8A%A8-0.4.0-006a75?style=for-the-badge)](AmbientLED-0.4.0-Kext.zip?raw=1) [![源码](https://img.shields.io/badge/%E6%BA%90%E7%A0%81-ZIP-006a75?style=for-the-badge)](Codigo.zip?raw=1)
+[![应用](https://img.shields.io/badge/%E5%BA%94%E7%94%A8-0.4.1-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.4.1/AmbientLED-0.4.1-App.zip) [![驱动](https://img.shields.io/badge/%E9%A9%B1%E5%8A%A8-0.4.0-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.4.1/AmbientLED-0.4.0-Kext.zip) [![源码](https://img.shields.io/badge/%E6%BA%90%E7%A0%81-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.4.1/Codigo.zip)
 
-[SHA-256](SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
+[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.4.1/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
 
 ## 安装
 
