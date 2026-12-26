@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>AmbientLED</title><link>https://github.com/kaoskinkae/AmbientLED/releases</link><description>Stable macOS app releases</description>
+<item><title>AmbientLED 0.7.0</title><sparkle:version>10</sparkle:version><sparkle:shortVersionString>0.7.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description>Menu bar controls, optional confirmation sounds, hardware details and protocol checks. You can keep kext 0.5.1. The experimental 0.5.2 driver is a separate manual download.</description>
+<enclosure url="https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.0/AmbientLED-0.7.0-App.zip" sparkle:edSignature="6jqR7XRaUnvdesMvY/tuBM66iSY9CSdGdhc9442cdQvVAHrT3TdhtagizMoGhuolXs6TP0mJj+DPb4bnMoY5BQ==" length="3013766" type="application/octet-stream"/></item>
 <item><title>AmbientLED 0.6.1</title><sparkle:version>9</sparkle:version><sparkle:shortVersionString>0.6.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description>Check app and driver versions in one window in eight languages. AmbientLED.kext 0.5.0 is unchanged. Sparkle updates only the app.</description>
 <enclosure url="https://github.com/kaoskinkae/AmbientLED/releases/download/v0.6.1/AmbientLED-0.6.1-App.zip" sparkle:edSignature="6gCrcxioaLb2D818LlyBSJ7kBXCgaVu3up+n3ZE10r4FF8Q76ItcnKhtYfOR+eKpFCFQ+rydrLKvcVsYtxiNCw==" length="2969316" type="application/octet-stream"/></item>
