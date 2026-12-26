@@ -4,6 +4,8 @@
 
 # AmbientLED 0.6.1
 
+> **[Prueba para Z390 UD · AmbientLED-0.5.1-USB.zip](https://raw.githubusercontent.com/kaoskinkae/AmbientLED/main/Testing/0.5.1/AmbientLED-0.5.1-USB.zip)** — Añade una etiqueta PCI a LPCB sin cambiar el control RGB. La versión estable del kext sigue siendo la 0.5.0. Arranque sin verificar. Prueba primero en una EFI USB y conserva una copia funcional. [SHA-256](Testing/0.5.1/SHA256SUMS)
+
 Controla una tira RGB de 12 V conectada a LED_C desde macOS Tahoe. Elige un color fijo o recupera el ciclo multicolor de la placa.
 
 ## Descargas

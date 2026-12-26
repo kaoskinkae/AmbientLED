@@ -4,6 +4,8 @@
 
 # AmbientLED 0.6.1
 
+> **[Z390 UD test build · AmbientLED-0.5.1-USB.zip](https://raw.githubusercontent.com/kaoskinkae/AmbientLED/main/Testing/0.5.1/AmbientLED-0.5.1-USB.zip)** — Adds a PCI label to LPCB without changing RGB control. The stable kext remains 0.5.0. Boot unverified. Test on a USB EFI first and keep a working backup. [SHA-256](Testing/0.5.1/SHA256SUMS)
+
 Control a 12 V RGB strip connected to LED_C directly from macOS Tahoe. Select a fixed colour or restore the hardware colour cycle.
 
 ## Downloads
