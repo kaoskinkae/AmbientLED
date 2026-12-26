@@ -4,6 +4,12 @@
 
 # AmbientLED 0.6.1
 
+> **[AmbientLED.kext 0.5.1](https://github.com/kaoskinkae/AmbientLED/releases/tag/kext-0.5.1) · Gigabyte Z390 UD · macOS Tahoe**
+>
+> Le Mac a démarré avec le kext expérimental. IORegistry affichait le nom de LPCB à `Internal@0,31,0`. Le pont était absent des Informations système → PCI.
+>
+> `8086:A305` · `AmbientLEDProtocol = 2` · `RGBWritable = Yes` · [SHA-256](Testing/0.5.1/SHA256SUMS)
+
 Pilotez un ruban RGB 12 V branché sur LED_C depuis macOS Tahoe. Choisissez une couleur fixe ou rétablissez le cycle multicolore de la carte.
 
 ## Téléchargements

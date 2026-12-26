@@ -4,7 +4,11 @@
 
 # AmbientLED 0.6.1
 
-> **[Z390 UD test build · AmbientLED-0.5.1-USB.zip](https://raw.githubusercontent.com/kaoskinkae/AmbientLED/main/Testing/0.5.1/AmbientLED-0.5.1-USB.zip)** — Adds a PCI label to LPCB without changing RGB control. The stable kext remains 0.5.0. Boot unverified. Test on a USB EFI first and keep a working backup. [SHA-256](Testing/0.5.1/SHA256SUMS)
+> **[AmbientLED.kext 0.5.1](https://github.com/kaoskinkae/AmbientLED/releases/tag/kext-0.5.1) · Gigabyte Z390 UD · macOS Tahoe**
+>
+> The test machine booted with the experimental kext. IORegistry showed the LPCB label at `Internal@0,31,0`. System Information → PCI omitted the bridge.
+>
+> `8086:A305` · `AmbientLEDProtocol = 2` · `RGBWritable = Yes` · [SHA-256](Testing/0.5.1/SHA256SUMS)
 
 Control a 12 V RGB strip connected to LED_C directly from macOS Tahoe. Select a fixed colour or restore the hardware colour cycle.
 

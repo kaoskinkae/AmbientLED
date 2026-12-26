@@ -4,6 +4,12 @@
 
 # AmbientLED 0.6.1
 
+> **[AmbientLED.kext 0.5.1](https://github.com/kaoskinkae/AmbientLED/releases/tag/kext-0.5.1) · Gigabyte Z390 UD · macOS Tahoe**
+>
+> 测试机使用实验版 kext 成功启动。IORegistry 在 `Internal@0,31,0` 显示了 LPCB 标签。“系统信息”→ PCI 中未列出该桥。
+>
+> `8086:A305` · `AmbientLEDProtocol = 2` · `RGBWritable = Yes` · [SHA-256](Testing/0.5.1/SHA256SUMS)
+
 在 macOS Tahoe 中控制连接至 LED_C 的 12 V RGB 灯带。可以选择固定颜色，也可以恢复主板的自动变色模式。
 
 ## 下载
