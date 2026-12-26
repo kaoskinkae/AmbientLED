@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>AmbientLED</title><link>https://github.com/kaoskinkae/AmbientLED/releases</link><description>Stable macOS app releases</description>
+<item><title>AmbientLED 0.6.1</title><sparkle:version>9</sparkle:version><sparkle:shortVersionString>0.6.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description>Check app and driver versions in one window in eight languages. AmbientLED.kext 0.5.0 is unchanged. Sparkle updates only the app.</description>
+<enclosure url="https://github.com/kaoskinkae/AmbientLED/releases/download/v0.6.1/AmbientLED-0.6.1-App.zip" sparkle:edSignature="6gCrcxioaLb2D818LlyBSJ7kBXCgaVu3up+n3ZE10r4FF8Q76ItcnKhtYfOR+eKpFCFQ+rydrLKvcVsYtxiNCw==" length="2969316" type="application/octet-stream"/></item>
 <item><title>AmbientLED 0.6.0</title><sparkle:version>8</sparkle:version><sparkle:shortVersionString>0.6.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description>Eight languages, Liquid Glass and session authorisation. Only the app is updated. Keep your existing EFI and driver settings.</description>
 <enclosure url="https://github.com/kaoskinkae/AmbientLED/releases/download/v0.6.0/AmbientLED-0.6.0-App.zip" sparkle:edSignature="Rt/v9ArHvzUVDgqiONKp6i0kElNXJ5BTDz6MO5Wejcu7onvkpYT6E6plrieUnuVR8pfSSZR5ucXyRGULdLhOCw==" length="2876749" type="application/octet-stream"/></item>
