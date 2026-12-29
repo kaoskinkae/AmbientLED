@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>AmbientLED</title><link>https://github.com/kaoskinkae/AmbientLED/releases</link><description>Stable macOS app releases</description>
+<item><title>AmbientLED 0.7.2</title><sparkle:version>12</sparkle:version><sparkle:shortVersionString>0.7.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description>Menu titles now follow the selected language. No kext update is required.</description>
+<enclosure url="https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/AmbientLED-0.7.2-App.zip" sparkle:edSignature="PlNcgPP4HtMt/ew0hwoKLQUdTVZ5JWrQKTnz11SuQS0s+nsOgydCfD0zIe4Phfx3MVg5wT9PxQp9SxMCpZkkDA==" length="3026175" type="application/octet-stream"/></item>
 <item><title>AmbientLED 0.7.1</title><sparkle:version>11</sparkle:version><sparkle:shortVersionString>0.7.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description>Liquid Glass header with a localized subtitle in eight languages. The kext is unchanged.</description>
 <enclosure url="https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.1/AmbientLED-0.7.1-App.zip" sparkle:edSignature="zVECpWKVDri4U9U69+4m7mtVdMfxO/LNBI2durXo1w4f9NojFl93NrYhgQcDKvE3sXoM3nwiMcUcq9Iq68LWAg==" length="3018560" type="application/octet-stream"/></item>
