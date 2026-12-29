@@ -2,11 +2,13 @@
 
 [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · **Português** · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
 
-# AmbientLED 0.7.0
+# AmbientLED 0.7.1
+
+O cabeçalho Liquid Glass mostra «Iluminação RGB» no idioma escolhido. Atualize apenas a aplicação.
 
 O peixe branco na barra de menus dá acesso aos controlos, sons opcionais e detalhes do hardware. A app verifica o protocolo e aceita o kext 0.5.1. A versão experimental 0.5.2 reduz escritas e alguns riscos de conflito com SMCSuperIO. Falta testar o arranque e RGB numa EFI USB separada. Pasivo serve apenas para diagnóstico. Nunca carregue os dois controladores.
 
-[0.7.0 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.7.0)
+[0.7.1 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.7.1)
 
 > **[AmbientLED.kext 0.5.1](https://github.com/kaoskinkae/AmbientLED/releases/tag/kext-0.5.1) · Gigabyte Z390 UD · macOS Tahoe**
 >
@@ -18,9 +20,9 @@ Controle uma fita RGB de 12 V ligada ao conector LED_C no macOS Tahoe. Escolha u
 
 ## Downloads
 
-[![Aplicativo](https://img.shields.io/badge/Aplicativo-0.7.0-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.0/AmbientLED-0.7.0-App.zip) [![Driver](https://img.shields.io/badge/Driver-0.5.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.0/AmbientLED-0.5.2-Kext.zip) [![Código](https://img.shields.io/badge/C%C3%B3digo-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.0/Source.zip)
+[![Aplicativo](https://img.shields.io/badge/Aplicativo-0.7.1-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.1/AmbientLED-0.7.1-App.zip) [![Driver](https://img.shields.io/badge/Driver-0.5.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.1/AmbientLED-0.5.2-Kext.zip) [![Código](https://img.shields.io/badge/C%C3%B3digo-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.1/Source.zip)
 
-[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.0/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
+[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.1/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
 
 ## Instalação
 
