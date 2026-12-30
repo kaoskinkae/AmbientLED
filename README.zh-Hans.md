@@ -2,13 +2,13 @@
 
 [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · **简体中文**
 
-# AmbientLED 0.7.2
+# AmbientLED 0.7.2 · Kext 0.5.3
 
-Liquid Glass 标题栏以所选语言显示“RGB 灯光”。只需更新应用。
+改进了 LED 检测，可查看最近一次成功的指令。颜色更改仅对当前会话生效，BIOS 配置保持不变。Pasivo 仅用于诊断。请勿同时加载两个 kext。
 
-菜单栏中的白色小鱼提供快捷控制、可选提示音和硬件信息。应用会检查协议，仍可使用 0.5.1 驱动。实验版 0.5.2 减少重复写入，并降低部分 SMCSuperIO 冲突风险。启动和 RGB 功能尚待实机验证，请先在独立 USB EFI 上测试。Pasivo 仅用于诊断。切勿同时加载两个驱动。
+[AmbientLED.kext 0.5.3 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/kext-0.5.3)
 
-[0.7.2 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.7.2)
+[Estudio técnico · ES](Research/0.5.3/AmbientLED-0.5.3-Estudio.md) · [PDF · ES](Research/0.5.3/AmbientLED-0.5.3-Estudio.pdf)
 
 > **[AmbientLED.kext 0.5.1](https://github.com/kaoskinkae/AmbientLED/releases/tag/kext-0.5.1) · Gigabyte Z390 UD · macOS Tahoe**
 >
@@ -20,16 +20,16 @@ Liquid Glass 标题栏以所选语言显示“RGB 灯光”。只需更新应用
 
 ## 下载
 
-[![应用](https://img.shields.io/badge/%E5%BA%94%E7%94%A8-0.7.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/AmbientLED-0.7.2-App.zip) [![驱动](https://img.shields.io/badge/%E9%A9%B1%E5%8A%A8-0.5.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/AmbientLED-0.5.2-Kext.zip) [![源码](https://img.shields.io/badge/%E6%BA%90%E7%A0%81-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/Source.zip)
+[![应用](https://img.shields.io/badge/%E5%BA%94%E7%94%A8-0.7.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/kext-0.5.3/AmbientLED-0.7.2-App.zip) [![驱动](https://img.shields.io/badge/%E9%A9%B1%E5%8A%A8-0.5.3-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/kext-0.5.3/AmbientLED-0.5.3-Kext.zip) [![源码](https://img.shields.io/badge/%E6%BA%90%E7%A0%81-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/kext-0.5.3/Source.zip)
 
-[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
+[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/kext-0.5.3/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
 
 ## 安装
 
 > 实验版本，仅在一台配备 IT8688E 的技嘉 Z390 UD 英特尔平台上测试过。访问固件可能导致无法启动。请在另一块磁盘上保留可用的 EFI。
 
 1. 将 kext 复制到测试 U 盘的 EFI/OC/Kexts 目录，并在 Kernel → Add 中启用。
-2. 0.5.2 版 kext 无需 AmbientLED 启动参数。
+2. 0.5.3 版 kext 无需 AmbientLED 启动参数。
 3. 从 USB 启动，点击地球图标选择语言。每个会话授权一次，闲置 15 分钟后失效。Sparkle 仅更新应用。
 
 ```sh

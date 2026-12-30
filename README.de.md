@@ -2,13 +2,13 @@
 
 [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
 
-# AmbientLED 0.7.2
+# AmbientLED 0.7.2 · Kext 0.5.3
 
-Die Liquid-Glass-Kopfzeile zeigt „RGB-Beleuchtung“ in der gewählten Sprache. Nur die App muss aktualisiert werden.
+Verbesserte LED-Erkennung und Anzeige des letzten Befehls. Farbänderungen gelten für die Sitzung. Das BIOS-Profil bleibt unverändert. Pasivo dient nur zur Diagnose. Nie beide Kexts gleichzeitig laden.
 
-Der weiße Fisch in der Menüleiste bietet Steuerung, optionale Töne und Hardwaredetails. Die App prüft das Protokoll und unterstützt Kext 0.5.1. Die experimentelle Version 0.5.2 vermeidet unnötige Schreibzugriffe und reduziert mögliche Konflikte mit SMCSuperIO. Start und RGB sind noch am Gerät zu testen. Eine separate USB-EFI verwenden. Pasivo dient nur zur Diagnose. Nie beide Treiber laden.
+[AmbientLED.kext 0.5.3 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/kext-0.5.3)
 
-[0.7.2 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.7.2)
+[Estudio técnico · ES](Research/0.5.3/AmbientLED-0.5.3-Estudio.md) · [PDF · ES](Research/0.5.3/AmbientLED-0.5.3-Estudio.pdf)
 
 > **[AmbientLED.kext 0.5.1](https://github.com/kaoskinkae/AmbientLED/releases/tag/kext-0.5.1) · Gigabyte Z390 UD · macOS Tahoe**
 >
@@ -20,16 +20,16 @@ Steuere einen 12-V-RGB-Streifen am LED_C-Anschluss unter macOS Tahoe. Wähle ein
 
 ## Downloads
 
-[![App](https://img.shields.io/badge/App-0.7.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/AmbientLED-0.7.2-App.zip) [![Treiber](https://img.shields.io/badge/Treiber-0.5.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/AmbientLED-0.5.2-Kext.zip) [![Quellcode](https://img.shields.io/badge/Quellcode-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/Source.zip)
+[![App](https://img.shields.io/badge/App-0.7.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/kext-0.5.3/AmbientLED-0.7.2-App.zip) [![Treiber](https://img.shields.io/badge/Treiber-0.5.3-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/kext-0.5.3/AmbientLED-0.5.3-Kext.zip) [![Quellcode](https://img.shields.io/badge/Quellcode-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/kext-0.5.3/Source.zip)
 
-[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.7.2/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
+[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/kext-0.5.3/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
 
 ## Installation
 
 > Experimentell. Auf einem Intel-System mit Gigabyte Z390 UD und IT8688E getestet. Der Firmwarezugriff kann den Start blockieren. Bewahre eine funktionierende EFI auf einem anderen Laufwerk auf.
 
 1. Kopiere den Kext auf einem Test-USB-Stick nach EFI/OC/Kexts und aktiviere ihn unter Kernel → Add.
-2. Kext 0.5.2 benötigt keine AmbientLED-Startargumente.
+2. Kext 0.5.3 benötigt keine AmbientLED-Startargumente.
 3. Vom USB-Stick starten. Sprache über den Globus wählen. Freigabe pro Sitzung (15 Min. Inaktivität). Sparkle aktualisiert nur die App.
 
 ```sh
