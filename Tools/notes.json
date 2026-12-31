@@ -92,5 +92,17 @@
       "ru": "Новый значок со светящейся рыбкой.",
       "zh-Hans": "新增发光鱼图标。"
     }
+  ],
+  "0.7.3": [
+    {
+      "en": "The update prompt now shows the version history in eight languages. No kext update is required.",
+      "es": "El aviso de actualización muestra el historial de versiones en ocho idiomas. No necesitas actualizar el kext.",
+      "fr": "La fenêtre de mise à jour affiche l’historique des versions en huit langues. Le kext reste inchangé.",
+      "de": "Der Update-Dialog zeigt den Versionsverlauf in acht Sprachen. Kein Kext-Update erforderlich.",
+      "it": "L’avviso di aggiornamento mostra la cronologia in otto lingue. Non occorre aggiornare il kext.",
+      "pt": "O aviso de atualização apresenta o histórico em oito idiomas. Não é necessário atualizar o kext.",
+      "ru": "В окне обновления доступна история версий на восьми языках. Обновлять kext не нужно.",
+      "zh-Hans": "更新提示支持以八种语言显示版本历史。无需更新 kext。"
+    }
   ]
 }
