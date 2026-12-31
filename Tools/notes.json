@@ -1,0 +1,96 @@
+{
+  "heading": [
+    {
+      "es": "Novedades de",
+      "en": "What’s new in",
+      "fr": "Nouveautés de",
+      "de": "Neues in",
+      "it": "Novità di",
+      "pt": "Novidades de",
+      "ru": "Что нового в",
+      "zh-Hans": "版本更新"
+    }
+  ],
+  "0.7.2": [
+    {
+      "es": "Los títulos de los menús siguen el idioma de la aplicación.",
+      "en": "Menu titles follow the app language.",
+      "fr": "Les titres des menus suivent la langue de l’app.",
+      "de": "Die Menütitel folgen der Sprache der App.",
+      "it": "I titoli dei menu seguono la lingua dell’app.",
+      "pt": "Os títulos dos menus seguem o idioma da aplicação.",
+      "ru": "Заголовки меню отображаются на языке приложения.",
+      "zh-Hans": "菜单标题跟随应用语言。"
+    }
+  ],
+  "0.7.1": [
+    {
+      "es": "La cabecera Liquid Glass muestra el subtítulo en ocho idiomas.",
+      "en": "The Liquid Glass header supports subtitles in eight languages.",
+      "fr": "Le sous-titre de l’en-tête Liquid Glass est disponible en huit langues.",
+      "de": "Der Liquid Glass-Kopfbereich unterstützt acht Sprachen.",
+      "it": "Il sottotitolo Liquid Glass è disponibile in otto lingue.",
+      "pt": "O subtítulo do cabeçalho Liquid Glass está disponível em oito idiomas.",
+      "ru": "Подзаголовок Liquid Glass доступен на восьми языках.",
+      "zh-Hans": "Liquid Glass 标题栏的副标题支持八种语言。"
+    }
+  ],
+  "0.7.0": [
+    {
+      "es": "Controla la tira desde la barra de menús y activa sonidos de confirmación.",
+      "en": "Control the strip from the menu bar and enable confirmation sounds.",
+      "fr": "Contrôlez le ruban depuis la barre des menus et activez les sons de confirmation.",
+      "de": "Steuere den LED-Streifen über die Menüleiste und aktiviere Bestätigungstöne.",
+      "it": "Controlla la striscia dalla barra dei menu e attiva i suoni di conferma.",
+      "pt": "Controle a fita na barra de menus e ative sons de confirmação.",
+      "ru": "Управляйте лентой из строки меню и включайте звуки подтверждения.",
+      "zh-Hans": "从菜单栏控制灯带并启用确认提示音。"
+    },
+    {
+      "es": "Consulta el hardware detectado y la compatibilidad con el kext.",
+      "en": "Check detected hardware and kext compatibility.",
+      "fr": "Vérifiez le matériel détecté et la compatibilité du kext.",
+      "de": "Erkannte Hardware und Kext-Kompatibilität anzeigen.",
+      "it": "Verifica l’hardware rilevato e la compatibilità del kext.",
+      "pt": "Consulte o hardware detetado e a compatibilidade do kext.",
+      "ru": "Проверяйте оборудование и совместимость с kext.",
+      "zh-Hans": "查看检测到的硬件及 kext 兼容性。"
+    }
+  ],
+  "0.6.1": [
+    {
+      "es": "Compara las versiones de la aplicación y del kext en una sola ventana.",
+      "en": "Compare app and kext versions in one window.",
+      "fr": "Comparez les versions de l’app et du kext dans une seule fenêtre.",
+      "de": "App- und Kext-Versionen in einem Fenster vergleichen.",
+      "it": "Confronta le versioni dell’app e del kext in una finestra.",
+      "pt": "Compare as versões da aplicação e do kext numa única janela.",
+      "ru": "Сравнивайте версии приложения и kext в одном окне.",
+      "zh-Hans": "在同一窗口中比较应用与 kext 版本。"
+    }
+  ],
+  "0.6.0": [
+    {
+      "es": "Nueva interfaz Liquid Glass y autorización por sesión.",
+      "en": "Liquid Glass interface and per-session authorisation.",
+      "fr": "Interface Liquid Glass et autorisation par session.",
+      "de": "Liquid Glass-Oberfläche und Autorisierung pro Sitzung.",
+      "it": "Interfaccia Liquid Glass e autorizzazione per sessione.",
+      "pt": "Interface Liquid Glass e autorização por sessão.",
+      "ru": "Интерфейс Liquid Glass и авторизация на время сеанса.",
+      "zh-Hans": "Liquid Glass 界面和会话授权。"
+    }
+  ],
+  "0.4.1": [
+    {
+      "es": "Nuevo icono del pez luminoso.",
+      "en": "New glowing fish icon.",
+      "fr": "Nouvelle icône de poisson lumineux.",
+      "de": "Neues Symbol mit leuchtendem Fisch.",
+      "it": "Nuova icona del pesce luminoso.",
+      "pt": "Novo ícone do peixe luminoso.",
+      "ru": "Новый значок со светящейся рыбкой.",
+      "zh-Hans": "新增发光鱼图标。"
+    }
+  ]
+}
