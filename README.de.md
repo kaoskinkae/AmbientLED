@@ -2,15 +2,17 @@
 
 [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
 
-# AmbientLED 0.8.1 · Kext 0.5.3
+# AmbientLED 0.8.2 · Kext 0.5.3
 
-Hintergrundstart bei der Anmeldung und optionale Wiederherstellung der Beleuchtung nach dem Ruhezustand.
+Licht bei Anmeldung wiederherstellen. Optionales ServicioRGB.pkg separat von GitHub installieren.
+
+[ServicioRGB.pkg](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/ServicioRGB.pkg) · [Z390 UD · #9900FF · kaoskinkae + Google AI](Research/0.8.2/) · [EN / ES](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.8.2)
 
 Wähle einen Ordner für config.json und stelle beim Öffnen von AmbientLED das zuletzt angewendete Profil wieder her. Der Start bei der Anmeldung ist optional. macOS kann Administratorrechte anfordern. Behalte Kext 0.5.3.
 
 Verbesserte LED-Erkennung und Anzeige des letzten Befehls. Farbänderungen gelten für die Sitzung. Das BIOS-Profil bleibt unverändert. Pasivo dient nur zur Diagnose. Nie beide Kexts gleichzeitig laden.
 
-[AmbientLED.kext 0.5.3 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.8.1)
+[AmbientLED.kext 0.5.3 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.8.2)
 
 [Estudio técnico · ES](Research/0.5.3/AmbientLED-0.5.3-Estudio.md) · [PDF · ES](Research/0.5.3/AmbientLED-0.5.3-Estudio.pdf)
 
@@ -24,9 +26,9 @@ Steuere einen 12-V-RGB-Streifen am LED_C-Anschluss unter macOS Tahoe. Wähle ein
 
 ## Downloads
 
-[![App](https://img.shields.io/badge/App-0.8.1-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.1/AmbientLED-0.8.1-App.zip) [![Treiber](https://img.shields.io/badge/Treiber-0.5.3-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.1/AmbientLED-0.5.3-Kext.zip) [![Quellcode](https://img.shields.io/badge/Quellcode-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.1/Source.zip)
+[![App](https://img.shields.io/badge/App-0.8.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/AmbientLED-0.8.2-App.zip) [![Treiber](https://img.shields.io/badge/Treiber-0.5.3-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/AmbientLED-0.5.3-Kext.zip) [![Quellcode](https://img.shields.io/badge/Quellcode-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/Source.zip)
 
-[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.1/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
+[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
 
 ## Installation
 

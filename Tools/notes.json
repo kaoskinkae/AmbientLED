@@ -138,5 +138,17 @@
       "ru": "Фоновый запуск при входе и восстановление подсветки после сна по желанию.",
       "zh-Hans": "登录时在后台启动，可选择在唤醒后恢复灯光。"
     }
+  ],
+  "0.8.2": [
+    {
+      "en": "Restore lighting at login. Optional ServicioRGB.pkg requires separate installation from GitHub.",
+      "es": "Recupera el color al iniciar sesión. El paquete opcional ServicioRGB.pkg se instala por separado desde GitHub.",
+      "fr": "Restauration à la connexion. Installez séparément le service facultatif ServicioRGB.pkg depuis GitHub.",
+      "de": "Licht bei Anmeldung wiederherstellen. Optionales ServicioRGB.pkg separat von GitHub installieren.",
+      "it": "Ripristino al login. Installa separatamente il pacchetto facoltativo ServicioRGB.pkg da GitHub.",
+      "pt": "Restauro ao iniciar sessão. Instale o pacote opcional ServicioRGB.pkg separadamente a partir do GitHub.",
+      "ru": "Восстановление подсветки при входе. Дополнительный пакет ServicioRGB.pkg устанавливается отдельно с GitHub.",
+      "zh-Hans": "登录时恢复灯光。可选的 ServicioRGB.pkg 需从 GitHub 单独下载安装。"
+    }
   ]
 }

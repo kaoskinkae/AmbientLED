@@ -2,15 +2,17 @@
 
 [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · **简体中文**
 
-# AmbientLED 0.8.1 · Kext 0.5.3
+# AmbientLED 0.8.2 · Kext 0.5.3
 
-登录时在后台启动，可选择在唤醒后恢复灯光。
+登录时恢复灯光。可选的 ServicioRGB.pkg 需从 GitHub 单独下载安装。
+
+[ServicioRGB.pkg](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/ServicioRGB.pkg) · [Z390 UD · #9900FF · kaoskinkae + Google AI](Research/0.8.2/) · [EN / ES](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.8.2)
 
 选择 config.json 的保存文件夹，打开 AmbientLED 时恢复上次应用的灯光配置。 可选择登录时打开。macOS 可能会请求管理员授权。请保留 kext 0.5.3。
 
 改进了 LED 检测，可查看最近一次成功的指令。颜色更改仅对当前会话生效，BIOS 配置保持不变。Pasivo 仅用于诊断。请勿同时加载两个 kext。
 
-[AmbientLED.kext 0.5.3 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.8.1)
+[AmbientLED.kext 0.5.3 · GitHub Releases](https://github.com/kaoskinkae/AmbientLED/releases/tag/v0.8.2)
 
 [Estudio técnico · ES](Research/0.5.3/AmbientLED-0.5.3-Estudio.md) · [PDF · ES](Research/0.5.3/AmbientLED-0.5.3-Estudio.pdf)
 
@@ -24,9 +26,9 @@
 
 ## 下载
 
-[![应用](https://img.shields.io/badge/%E5%BA%94%E7%94%A8-0.8.1-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.1/AmbientLED-0.8.1-App.zip) [![驱动](https://img.shields.io/badge/%E9%A9%B1%E5%8A%A8-0.5.3-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.1/AmbientLED-0.5.3-Kext.zip) [![源码](https://img.shields.io/badge/%E6%BA%90%E7%A0%81-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.1/Source.zip)
+[![应用](https://img.shields.io/badge/%E5%BA%94%E7%94%A8-0.8.2-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/AmbientLED-0.8.2-App.zip) [![驱动](https://img.shields.io/badge/%E9%A9%B1%E5%8A%A8-0.5.3-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/AmbientLED-0.5.3-Kext.zip) [![源码](https://img.shields.io/badge/%E6%BA%90%E7%A0%81-ZIP-006a75?style=for-the-badge)](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/Source.zip)
 
-[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.1/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
+[SHA-256](https://github.com/kaoskinkae/AmbientLED/releases/download/v0.8.2/SHA256SUMS) · [InsanelyMac](https://www.insanelymac.com/forum/topic/363601-ambientled-for-macos-tahoe-%E2%80%93-rgb-control-on-the-gigabyte-z390-ud-it8688e/)
 
 ## 安装
 
