@@ -65,3 +65,9 @@ sudo rm /Library/PrivilegedHelperTools/local.z390.AmbientLED.rgb
 ## Next question
 
 Can a future version restore the selection earlier, before interactive login? We still need to establish when the controller is ready and which profile should apply on a shared machine. The firmware remains in control before macOS loads. This release adds no firmware write or OpenCore modification.
+
+### Matching the behaviour observed with Windows
+
+Choose a distinctive colour in the Windows utility. Compare a restart and an ordinary shutdown followed by power-on. Record the colour at the first visible light, the firmware splash, OpenCore, the OS loading screen and login. Repeat with a second colour to rule out a coincidental default. These are proposed comparative tests.
+
+If both choices follow the board through OpenCore before any OS loads, a macOS daemon cannot account for that. Investigate documented board or controller persistence and distinguish retained standby power from nonvolatile storage. If the colour appears during OS startup, an early macOS service could apply a separately authorised machine-wide profile once the driver is ready. The current service deliberately requires an active console user. No unverified BIOS writes are proposed.
