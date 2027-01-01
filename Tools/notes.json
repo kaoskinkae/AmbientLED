@@ -126,5 +126,17 @@
       "ru": "Запуск при входе в систему необязателен. macOS может запросить права администратора. Оставьте kext 0.5.3.",
       "zh-Hans": "可选择登录时打开。macOS 可能会请求管理员授权。请保留 kext 0.5.3。"
     }
+  ],
+  "0.8.1": [
+    {
+      "en": "Start in the background at login and optionally restore lighting after wake.",
+      "es": "Inicio en segundo plano al iniciar sesión y restauración opcional de la iluminación al salir del reposo.",
+      "fr": "Démarrage en arrière-plan à la connexion et restauration facultative de l’éclairage au réveil.",
+      "de": "Hintergrundstart bei der Anmeldung und optionale Wiederherstellung der Beleuchtung nach dem Ruhezustand.",
+      "it": "Avvio in background al login e ripristino facoltativo delle luci al risveglio.",
+      "pt": "Início em segundo plano ao iniciar sessão e restauro opcional da iluminação ao sair do repouso.",
+      "ru": "Фоновый запуск при входе и восстановление подсветки после сна по желанию.",
+      "zh-Hans": "登录时在后台启动，可选择在唤醒后恢复灯光。"
+    }
   ]
 }
