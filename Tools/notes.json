@@ -104,5 +104,27 @@
       "ru": "В окне обновления доступна история версий на восьми языках. Обновлять kext не нужно.",
       "zh-Hans": "更新提示支持以八种语言显示版本历史。无需更新 kext。"
     }
+  ],
+  "0.8.0": [
+    {
+      "en": "Choose a folder for config.json and restore your last applied lighting profile when AmbientLED opens.",
+      "es": "Elige una carpeta para config.json y recupera el último perfil aplicado al abrir AmbientLED.",
+      "fr": "Choisissez un dossier pour config.json et retrouvez le dernier profil appliqué à l’ouverture d’AmbientLED.",
+      "de": "Wähle einen Ordner für config.json und stelle beim Öffnen von AmbientLED das zuletzt angewendete Profil wieder her.",
+      "it": "Scegli una cartella per config.json e ripristina l’ultimo profilo applicato all’apertura di AmbientLED.",
+      "pt": "Escolha uma pasta para config.json e recupere o último perfil aplicado ao abrir o AmbientLED.",
+      "ru": "Выберите папку для config.json и восстанавливайте последний применённый профиль при открытии AmbientLED.",
+      "zh-Hans": "选择 config.json 的保存文件夹，打开 AmbientLED 时恢复上次应用的灯光配置。"
+    },
+    {
+      "en": "Opening at login is optional. macOS may request administrator permission. Keep kext 0.5.3.",
+      "es": "Abrir la app al iniciar sesión es opcional. macOS puede pedir autorización de administrador. Conserva el kext 0.5.3.",
+      "fr": "Le lancement à la connexion est facultatif. macOS peut demander une autorisation administrateur. Conservez le kext 0.5.3.",
+      "de": "Der Start bei der Anmeldung ist optional. macOS kann Administratorrechte anfordern. Behalte Kext 0.5.3.",
+      "it": "L’avvio al login è facoltativo. macOS può richiedere i permessi di amministratore. Mantieni il kext 0.5.3.",
+      "pt": "A abertura ao iniciar sessão é opcional. O macOS pode pedir autorização de administrador. Mantenha o kext 0.5.3.",
+      "ru": "Запуск при входе в систему необязателен. macOS может запросить права администратора. Оставьте kext 0.5.3.",
+      "zh-Hans": "可选择登录时打开。macOS 可能会请求管理员授权。请保留 kext 0.5.3。"
+    }
   ]
 }
