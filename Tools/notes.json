@@ -150,5 +150,17 @@
       "ru": "Восстановление подсветки при входе. Дополнительный пакет ServicioRGB.pkg устанавливается отдельно с GitHub.",
       "zh-Hans": "登录时恢复灯光。可选的 ServicioRGB.pkg 需从 GitHub 单独下载安装。"
     }
+  ],
+  "0.8.4": [
+    {
+      "en": "Updates now includes ServicioRGB. For pre-login lighting, install ServicioRGB 0.8.4 from GitHub before updating the app.",
+      "es": "Actualizaciones incluye ServicioRGB. Para recuperar el color antes de iniciar sesión, instala primero ServicioRGB 0.8.4 desde GitHub y después actualiza la aplicación.",
+      "fr": "Les mises à jour incluent ServicioRGB. Pour restaurer les couleurs avant la connexion, installez ServicioRGB 0.8.4 depuis GitHub avant de mettre à jour l’application.",
+      "de": "Die Updateansicht zeigt jetzt ServicioRGB. Für Licht vor der Anmeldung zuerst ServicioRGB 0.8.4 von GitHub installieren, dann die App aktualisieren.",
+      "it": "Aggiornamenti include ServicioRGB. Per ripristinare il colore prima del login, installa ServicioRGB 0.8.4 da GitHub prima di aggiornare l’app.",
+      "pt": "As atualizações incluem ServicioRGB. Para restaurar a cor antes de iniciar sessão, instale o ServicioRGB 0.8.4 do GitHub antes de atualizar a aplicação.",
+      "ru": "В окне обновлений появился ServicioRGB. Для восстановления цвета до входа установите ServicioRGB 0.8.4 с GitHub перед обновлением приложения.",
+      "zh-Hans": "更新窗口现已显示 ServicioRGB。如需在登录前恢复灯光，请先从 GitHub 安装 ServicioRGB 0.8.4，再更新应用。"
+    }
   ]
 }
